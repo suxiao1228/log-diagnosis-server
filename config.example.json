@@ -1,0 +1,19 @@
+{
+  "platform_type": "elasticsearch",
+  "default_env": "PRD",
+  "request_timeout": 30,
+  "environments": {
+    "PRD": {
+      "base_url": "http://your-es-production:9200",
+      "auth_url": null
+    },
+    "PRE": {
+      "base_url": "http://your-es-staging:9200",
+      "auth_url": null
+    },
+    "T1": {
+      "base_url": "http://your-es-testing:9200",
+      "auth_url": null
+    }
+  }
+}
